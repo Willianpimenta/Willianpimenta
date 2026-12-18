@@ -1,70 +1,26 @@
-<h4 align="left">Hi 👋 I'm Willian Pimenta — Software Developer with a strong background in JavaScript ecosystems (React, Node.js, TypeScript).<br>I have international experience in Europe, working on real-world products with a focus on performance, scalability and clean architecture.</h4>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Willianpimenta&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Willianpimenta&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<img align="right" height="150" src="https://tenor.com/pt-BR/view/pixel-art-pixels-loading-computer-gif-27403766"  />
-
-### Languages and Tools
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="30" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-</div>
-
-### Social media
-
-<div align="left">
-  <a href="https://www.instagram.com/willianrodriguespi/?hl=pt" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.youtube.com/@willianrodrigues9744" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.twitch.tv/pimentawill" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  </a>
-  <a href="mailto:wr.198400@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.facebook.com/willian.rodrigues.31392410/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  />
-  </a>
-  <a href="https://x.com/Willian23745361" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
-  </a>
-</div>
-
-###
-
-<img src="https://raw.githubusercontent.com/Willianpimenta/Willianpimenta/output/snake.svg" alt="Snake animation" />
-
-###
+Willian Pimenta
+Full-stack developer building web products with React, TypeScript, Next.js and Node.js.
+Based in Fortaleza, Brazil. Working with clients in Brazil, Switzerland and the US.
+Desenvolvedor full-stack brasileiro, com experiência em produtos reais e clientes internacionais.
+What I build
+Web platforms and dashboards for real business operations
+APIs and integrations (payments, CRM, Google Drive, automation)
+AI-assisted workflows inside products, not demos
+Landing pages and sites that need to convert, not just look good
+Currently building
+BRE Hub — internal platform for a real-estate operation: dashboard, AI chat that generates contracts from templates, automatic saving to Google Drive, inspections, maintenance and alerts. Built solo, designed to become a SaaS product. (private repo)
+Experience
+AstrunDev — iGaming platforms (6 products)
+Freelance — clients in Switzerland and the US
+Correios — IT support
+Computer Science — Estácio, graduating end of 2026
+Stack
+TypeScript React Next.js Node.js Python PHP SQL PostgreSQL/MySQL AWS GitHub Hostinger
+Also: drone pilot and filmmaker — I shoot and edit product/property video when a project needs it.
+Focus for 2027
+AI applied to real products
+Scaling BRE Hub from internal tool to SaaS
+Growing as a developer in public: code, writing and shipped projects
+Contact
+LinkedIn: https://www.linkedin.com/in/willian-rodrigues-dev
+GitHub: https://github.com/Willianpimenta
